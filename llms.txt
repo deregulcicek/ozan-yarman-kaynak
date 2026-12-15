@@ -1,5 +1,6 @@
 # Prof. Dr. Ozan Yarman — kaynak özeti
 
+> Bu GitHub kopyası geçicidir; içerik sahibinin kendi GitHub/Pages hesabına taşınmalıdır.
 > Bu sayfa resmi site değildir. Birincil kaynaklar aşağıdadır.
 
 - Ana site: https://www.ozanyarman.com/
