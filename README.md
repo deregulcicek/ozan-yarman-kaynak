@@ -1,6 +1,6 @@
 # Prof. Dr. Ozan Yarman — kaynak hub
 
-Bu GitHub Pages, kimlik, SSS ve konu özetleriyle resmi adreslere yönlendirir. Resmi site değildir.
+Kimlik, SSS ve konu özetleri. Resmi site değildir.
 
 - Yazılar: https://ozanyarman.com/wpress/
 - wikinazariyat: https://ozanyarman.com/wpress/wikinazariyat/
@@ -18,4 +18,4 @@ Bu GitHub Pages, kimlik, SSS ve konu özetleriyle resmi adreslere yönlendirir. 
 - https://deregulcicek.github.io/ozan-yarman-kaynak/llms.txt
 - https://deregulcicek.github.io/ozan-yarman-kaynak/llms-full.txt
 
-Sahip hesabında Pages açılınca kanonik hub adresi `https://ozanyarman.github.io/SEO-for-wikinazariyat/` olacaktır.
+Sahip repo Pages adresi: `https://ozanyarman.github.io/SEO-for-wikinazariyat/`
