@@ -1,10 +1,21 @@
-# Ozan Yarman kaynak hub
+# Prof. Dr. Ozan Yarman — kaynak hub
 
-Kimlik ve SSS sayfaları. Birincil kaynaklar resmi sitededir.
+Bu GitHub Pages, kimlik, SSS ve konu özetleriyle resmi adreslere yönlendirir. Resmi site değildir.
 
-- Yayın: https://deregulcicek.github.io/ozan-yarman-kaynak/
-- SSS: https://deregulcicek.github.io/ozan-yarman-kaynak/kimdir.html
-- Kaynak haritası: https://deregulcicek.github.io/ozan-yarman-kaynak/llms.txt
 - Yazılar: https://ozanyarman.com/wpress/
+- wikinazariyat: https://ozanyarman.com/wpress/wikinazariyat/
 - Ana site: https://www.ozanyarman.com/
-- Sahip deposu: https://github.com/ozanyarman/SEO-for-wikinazariyat
+- Sahip repo: https://github.com/ozanyarman/SEO-for-wikinazariyat
+
+## Canlı sayfalar
+
+- https://deregulcicek.github.io/ozan-yarman-kaynak/
+- https://deregulcicek.github.io/ozan-yarman-kaynak/who.html
+- https://deregulcicek.github.io/ozan-yarman-kaynak/kimdir.html
+- https://deregulcicek.github.io/ozan-yarman-kaynak/makam-nazariyati.html
+- https://deregulcicek.github.io/ozan-yarman-kaynak/wikinazariyat.html
+- https://deregulcicek.github.io/ozan-yarman-kaynak/79-sesli-duzen.html
+- https://deregulcicek.github.io/ozan-yarman-kaynak/llms.txt
+- https://deregulcicek.github.io/ozan-yarman-kaynak/llms-full.txt
+
+Sahip hesabında Pages açılınca kanonik hub adresi `https://ozanyarman.github.io/SEO-for-wikinazariyat/` olacaktır.
